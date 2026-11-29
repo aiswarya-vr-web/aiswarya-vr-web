@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I’m Aiswarya V R 
 
-<!--
-**aiswarya-vr-web/aiswarya-vr-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Computer Science and Engineering student passionate about Artificial Intelligence, Machine Learning and emerging technologies.
 
-Here are some ideas to get you started:
+I enjoy exploring how technology can solve real-world problems and building applications that combine software development with AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I’m expanding my knowledge of Python, Machine Learning, Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) and AI Agents.
+
+I’m continuously learning, experimenting with new technologies and working towards becoming an AI Engineer.
+
+Interests: Artificial Intelligence | Machine Learning | Generative AI | Software Development
+
+ Connect With Me
+
+* LinkedIn: https://linkedin.com/in/aiswarya-v-b93939402
+* Email: aiswaryavijayaraj02@gmail.com
