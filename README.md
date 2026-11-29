@@ -29,3 +29,25 @@ Minor: Electronics and Communication Engineering
 * NPTEL Elite – The Joy of Computing Using Python (IIT Madras)
 * NPTEL Elite – English Language for Competitive Exams (IIT Madras)
 * Cyber Security and Ethical Hacking Internship Certificate – Metaloop Global IT Services
+
+Featured Projects
+
+1. CloudGuard AI – Multi-Agent Framework for Cybersecurity Incident Response
+
+Technologies: Python, LLMs, RAG, AI Agents
+
+* Designing an AI-powered multi-agent framework for cybersecurity incident investigation and response.
+* Exploring threat detection, alert correlation and root-cause analysis.
+* Integrating LLMs, RAG and human-in-the-loop approval workflows.
+
+Status: In Progress
+
+2. LostNoMore – AI-Assisted Campus Lost & Found System
+
+Technologies: PHP, MySQL, JavaScript, HTML, CSS
+
+* Developed a campus lost-and-found platform with AI-generated verification questions.
+* Implemented OTP authentication and role-based access control.
+* Integrated secure session management and email notifications.
+
+Status: Completed
